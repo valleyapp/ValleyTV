@@ -58,10 +58,10 @@ Or download the APK directly from **[Releases](https://github.com/valleyapp/Vall
 
 **Also on** · متوفر أيضاً على
 
-![Windows](https://img.shields.io/badge/Windows-111111?style=flat-square&logo=windows&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-111111?style=flat-square&logo=apple&logoColor=white)
-![Android](https://img.shields.io/badge/Android-111111?style=flat-square&logo=android&logoColor=white)
-![iPhone](https://img.shields.io/badge/iPhone-111111?style=flat-square&logo=apple&logoColor=white)
+[![Windows](https://img.shields.io/badge/Windows-111111?style=flat-square&logo=windows&logoColor=white)](https://github.com/valleyapp/ValleyDesktop/releases/latest)
+[![macOS](https://img.shields.io/badge/macOS-111111?style=flat-square&logo=apple&logoColor=white)](https://github.com/valleyapp/ValleyDesktop/releases/latest)
+[![Android](https://img.shields.io/badge/Android-111111?style=flat-square&logo=android&logoColor=white)](https://github.com/valleyapp/ValleyMobile/releases/latest)
+[![iPhone](https://img.shields.io/badge/iPhone-111111?style=flat-square&logo=apple&logoColor=white)](https://github.com/valleyapp/ValleyMobile/releases/latest)
 
 <sub>Made by Hassan</sub>
 
