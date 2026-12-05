@@ -61,7 +61,7 @@ Or download the APK directly from **[Releases](https://github.com/valleyapp/Vall
 ![Windows](https://img.shields.io/badge/Windows-111111?style=flat-square&logo=windows&logoColor=white)
 ![macOS](https://img.shields.io/badge/macOS-111111?style=flat-square&logo=apple&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-111111?style=flat-square&logo=android&logoColor=white)
-![iPhone](https://img.shields.io/badge/iPhone-111111?style=flat-square&logo=apple&logoColor=white)
+![iPhone](https://github.com/valleyapp/ValleyMobie)
 
 <sub>Made by Hassan</sub>
 
