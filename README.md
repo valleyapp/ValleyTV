@@ -42,16 +42,6 @@ Or download the APK directly from **[Releases](https://github.com/valleyapp/Vall
 
 ---
 
-## ✨ Features · المميزات
-
-- 🎨 Glass design with your own accent color · تصميم زجاجي بلون تختاره
-- ☁️ Library, progress and "Continue watching" synced across devices · مكتبتك وتقدمك متزامنة بين أجهزتك
-- 🔗 Trakt & MDBList · ربط Trakt و MDBList
-- ⭐ IMDb · TMDB · Rotten Tomatoes · Metacritic · Trakt ratings · تقييمات من عدة مصادر
-- 👁 Mark movies, seasons and episodes as watched · تحديد المشاهدة للأفلام والمواسم والحلقات
-- 💬 Cast, studios, similar titles and reviews · الممثلون وشركات الإنتاج والأعمال المشابهة وآراء الناس
-- 🌐 Arabic & English · عربي وإنجليزي
-
 ---
 
 <div align="center">
